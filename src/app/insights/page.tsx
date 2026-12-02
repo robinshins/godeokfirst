@@ -36,6 +36,11 @@ const REGION_ORDER: InsightRegionSlug[] = [
   'anjung',
   'cheongbuk',
   'segyo',
+  'ichung',
+  'bijeon',
+  'yongi',
+  'sosabeol',
+  'pyeongtaek-station',
   'pyeongtaek',
 ];
 

@@ -11,6 +11,11 @@ export type InsightRegionSlug =
   | 'anjung'
   | 'cheongbuk'
   | 'segyo'
+  | 'ichung'
+  | 'bijeon'
+  | 'yongi'
+  | 'sosabeol'
+  | 'pyeongtaek-station'
   | 'pyeongtaek';
 
 export type InsightTreatment =
@@ -84,6 +89,11 @@ const REGION_LABEL: Record<InsightRegionSlug, string> = {
   anjung: '안중읍',
   cheongbuk: '청북읍',
   segyo: '세교동',
+  ichung: '이충동',
+  bijeon: '비전동',
+  yongi: '용이동',
+  sosabeol: '소사벌',
+  'pyeongtaek-station': '평택역',
   pyeongtaek: '평택',
 };
 

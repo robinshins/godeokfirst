@@ -49,6 +49,11 @@ const ALLOWED_REGION_SLUGS = new Set([
   'anjung',
   'cheongbuk',
   'segyo',
+  'ichung',
+  'bijeon',
+  'yongi',
+  'sosabeol',
+  'pyeongtaek-station',
   'pyeongtaek',
 ]);
 
